@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "756248658430",
+    "project_id": "book-club-ef1b2",
+    "storage_bucket": "book-club-ef1b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:756248658430:android:acd14f118604103d2680af",
+        "android_client_info": {
+          "package_name": "com.example.book_club"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDDudexGGuy616TXt7HENV6nzQR0k93dk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
